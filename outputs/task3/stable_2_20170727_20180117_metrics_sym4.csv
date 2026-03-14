@@ -1,0 +1,2 @@
+segment,n,wavelet,level,threshold_mode,ema_span,smooth_original,smooth_wavelet_denoise,smooth_wavelet_trend,smooth_ema,corr_wavelet_denoise,corr_wavelet_trend,corr_ema,lag_wavelet_denoise,lag_wavelet_trend,lag_ema
+stable_2_20170727_20180117,120,sym4,auto,soft,20,0.013208312115532436,0.000847114942747501,0.0006735967445755175,0.0005579469481019854,0.9921904173671827,0.9915889512206227,0.9871299474605649,0,0,5

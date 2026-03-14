@@ -1,0 +1,28 @@
+Mid-term Preliminary Results Summary
+========================================
+
+Dataset:
+- 2 stable segments and 2 unstable segments (120 trading days each)
+
+Key metrics (mean across segments):
+
+Stable regime:
+- EMA lag (days): 5.50
+- Wavelet denoise lag (days): 0.00
+- EMA correlation: 0.966
+- Wavelet denoise correlation: 0.982
+- EMA smoothness: 0.000886
+- Wavelet denoise smoothness: 0.001681
+
+Unstable regime:
+- EMA lag (days): 6.00
+- Wavelet denoise lag (days): 0.00
+- EMA correlation: 0.786
+- Wavelet denoise correlation: 0.948
+- EMA smoothness: 0.004302
+- Wavelet denoise smoothness: 0.013075
+
+Interpretation:
+- EMA generally produces stronger smoothing (lower smoothness) but introduces several days of lag.
+- Wavelet denoising shows near-zero lag, which is desirable for responsiveness.
+- In unstable regimes, correlation often drops under EMA due to over-smoothing; wavelet tends to preserve signal structure better.
